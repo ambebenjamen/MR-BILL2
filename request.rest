@@ -1,0 +1,10 @@
+GET http://localhost:5000/post
+
+###
+
+post http://localhost:5000/email
+Content-Type: application/json
+
+{
+    "email":""
+}
